@@ -1,7 +1,7 @@
 (defsystem "cl-stack-llm-demo"
   :version "0.1.0"
   :description "Canary: vllm.cpp llm-protocol + MCP sampling + ai-agent-protocol"
-  :author "egao1980"
+  :author "Nikolai Matiushev"
   :license "MIT"
   :depends-on ("alexandria"
                "llm-protocol"
@@ -26,7 +26,7 @@
 (defsystem "cl-stack-llm-demo/openai"
   :version "0.1.0"
   :description "LM Studio OpenAI-compat HTTP backend for cl-stack-llm-demo"
-  :author "egao1980"
+  :author "Nikolai Matiushev"
   :license "MIT"
   :depends-on ("cl-stack-llm-demo" "llm-protocol-openai" "http-backend-async"
                "event-backend-libuv")
@@ -37,7 +37,7 @@
 (defsystem "cl-stack-llm-demo/vllm"
   :version "0.1.0"
   :description "Live vllm.cpp backend for cl-stack-llm-demo"
-  :author "egao1980"
+  :author "Nikolai Matiushev"
   :license "MIT"
   :depends-on ("cl-stack-llm-demo" (:version "llm-backend-vllm-cpp" "0.3.2") (:version "vllm-cpp" "0.2.2"))
   :serial t
@@ -47,7 +47,7 @@
 (defsystem "cl-stack-llm-demo/llama"
   :version "0.1.0"
   :description "Live llama.cpp backend for cl-stack-llm-demo"
-  :author "egao1980"
+  :author "Nikolai Matiushev"
   :license "MIT"
   :depends-on ("cl-stack-llm-demo" "llm-backend-llama-cpp" "llama-cpp")
   :serial t
